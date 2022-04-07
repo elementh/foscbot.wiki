@@ -5,6 +5,7 @@ Start by creating a new python script at `src/FOSCBot.Core.Domain/Interop/`, and
 After doing that open the file `src/FOSCBot.Core.Domain/FOSCBot.Core.Domain.csproj` and search for the section that starts with `<!--  Interop Actions  -->`. This XML section has the following structure:
 
 ```xml
+<!--  Interop Actions  -->
 <ItemGroup>
   ...
   <None Update="Interop\EXAMPLE_ACTION.py">
