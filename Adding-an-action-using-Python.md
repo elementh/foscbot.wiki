@@ -38,4 +38,4 @@ def handle(conversation, event, args):
     Navigator.SendTextMessageAsync(args.client, args.chat, "Hello, bot world!")
 ```
 
-Be sure to implement both functions and check out the [existing actions](https://github.com/elementh/foscbot/tree/main/src/FOSCBot.Core.Domain/Interop) for more examples.
+Be sure to implement **both functions**, and check out the [existing actions](https://github.com/elementh/foscbot/tree/main/src/FOSCBot.Core.Domain/Interop) for more examples.
