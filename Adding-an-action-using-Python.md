@@ -1,4 +1,6 @@
-Adding new functionality to the bot using python is really easy, you just need to create a new python script at `src/FOSCBot.Core.Domain/Interop/`, and be sure that it ends in `Action.py`.
+Adding new functionality to the bot using python is really easy: 
+
+Start by creating a new python script at `src/FOSCBot.Core.Domain/Interop/`, and be sure that it ends in `Action.py`.
 
 After doing that open the file `src/FOSCBot.Core.Domain/FOSCBot.Core.Domain.csproj` and search for the section that starts with `<!--  Interop Actions  -->`. This XML section has the following structure:
 
